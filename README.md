@@ -55,8 +55,6 @@ No unzipping and no looking for it in Downloads. What you accept is in your libr
 
 You see who is online, and nothing gets into your library unless you accept it. If your friend is offline, it waits for them for 7 days. Once it has arrived, it’s deleted from the server.
 
-<sub>The pictures show version 0.2.3, which is coming soon. In 0.2.2 you can send all of this too, but the friends list and the profiles look different.</sub>
-
 <br>
 
 # Everything else in the box
@@ -87,7 +85,7 @@ Pull the drums, melodies, recordings and MIDI out of one song or many, sorted in
 
 ## All your melodies in one list
 
-Every pattern from your songs and every MIDI file, sorted into melodies, chords, basslines and drums. Play them, change the key, and drag them into your next beat.
+Every pattern from your songs and every MIDI file, sorted into melodies, chords, basslines and drums. Play them with sounds from your own library, change the key, and drag them into your next beat.
 
 <img src="pictures/midi.png" width="100%" alt="All MIDI: chords, melodies and basslines with a small picture of their notes, key, tempo and the song they are from.">
 
@@ -120,6 +118,7 @@ Which drums, 808s, kits and plugins show up most in your songs? StashBox counts 
 <tr><td valign="top"><b>FL Studio projects</b></td><td>Tempo, plugins, samples, patterns and working time. Take out sounds and MIDI, and find samples that went missing.</td></tr>
 <tr><td valign="top"><b>Vocal presets</b></td><td>Packs, notes, favorites and the plugins each preset needs. Copy them to FL Studio or drag them in.</td></tr>
 <tr><td valign="top"><b>Mini player</b></td><td>Stays in front of FL Studio, knows the song you have open, and opens with Ctrl+Alt+K.</td></tr>
+<tr><td valign="top"><b>Report a bug</b></td><td>Tell us what went wrong right from the app. You see everything before it is sent.</td></tr>
 <tr><td valign="top"><b>Your files</b></td><td>Stay where they are. Sounds and projects are read, and never renamed, moved or removed unless you ask for it.</td></tr>
 </table>
 
@@ -161,6 +160,8 @@ What you send waits there until your friend has it, 7 days at most.
 
 While it is open, StashBox tells our counter so with a random number, its version and a few totals, like how many kits you made and how many sounds you have. So we know how many people use it, and for what. It never sends names or anything about you, and you can switch it off under Settings.
 
+If you press *Report a bug*, your text goes to us, with the pictures and technical details you see next to it: the versions of StashBox and Windows, the page you were on and the last errors, without your Windows name and file paths. You can leave all of them out. We read it on a private page and in a private Discord channel. Pictures are deleted from our server after 90 days, reports after a year.
+
 Apart from that it goes online only to ask this page for a new version, which you can switch off, to download it when you say so, and for the follower count on the welcome page, which comes from here too. Instagram, Discord and GitHub open in your browser only when you click them. If your PC lacks Microsoft's WebView2, the setup offers to get it from Microsoft.
 
 </details>
@@ -169,7 +170,7 @@ Apart from that it goes online only to ask this page for a new version, which yo
 
 - This is an early version. Keep a backup of sounds and projects that matter to you.
 - To remove it, use *Installed apps* in Windows' settings. Your library stays unless you choose to delete it. Your sounds always stay.
-- Found a problem? [Tell us here](https://github.com/cozyxo/stashbox/issues). Anyone can read what you write, so leave out anything private.
+- Found a problem? Press *Report a bug* in the app, or [tell us here](https://github.com/cozyxo/stashbox/issues). Anyone can read what you write, so leave out anything private.
 - StashBox is free to use and to share, but its code isn't public.
 
 <sub>FL Studio is a trademark of Image-Line. StashBox isn't made or approved by Image-Line.</sub>
