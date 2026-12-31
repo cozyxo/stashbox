@@ -15,7 +15,7 @@ For Windows 11, 64-bit. The download is 22 MB. It needs no administrator rights 
 - **Collect your melodies.** Patterns and MIDI files in one place, with a piano roll, playback and transposing.
 - **Keep your vocal presets together.** Sort your vocal chains into packs, see which plugins they need, and drag them into FL Studio.
 - **See what you really use.** Find out which drums, 808s and kits show up most in your songs.
-- **Send to friends.** Make a profile, swap codes and send kits, sounds, vocal presets and whole FL Studio projects, up to 1 GB at once.
+- **Send to friends.** Make a profile, swap codes and send kits, sounds, whole folders, ZIP files, vocal presets and whole FL Studio projects, up to 1 GB at once.
 
 ## Windows shows a warning
 
