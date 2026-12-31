@@ -2,7 +2,7 @@
 
 **Your sounds, kits and FL Studio projects in one place.** A free Windows app for music producers.
 
-### [Download StashBox for Windows](https://github.com/cozyxo/kitlab-downloads/releases/latest/download/StashBox-Setup-x64.exe)
+### [Download StashBox for Windows](https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Setup-x64.exe)
 
 For Windows 11, 64-bit. The download is 22 MB. It needs no administrator rights and no account.
 
@@ -29,7 +29,7 @@ Your sounds and projects stay on your PC unless you send them to a friend. No ad
 
 - This is an early version. Keep a backup of sounds and projects that matter to you.
 - To remove it, use *Installed apps* in Windows' settings. Your library stays unless you choose to delete it. Your sounds always stay.
-- Found a problem? [Tell us here](https://github.com/cozyxo/kitlab-downloads/issues). Anyone can read what you write, so leave out anything private.
+- Found a problem? [Tell us here](https://github.com/cozyxo/stashbox/issues). Anyone can read what you write, so leave out anything private.
 - StashBox is free to use and to share, but its code isn't public.
 
 FL Studio is a trademark of Image-Line. StashBox isn't made or approved by Image-Line.
