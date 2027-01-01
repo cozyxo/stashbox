@@ -4,11 +4,10 @@
 
 <br>
 
-<a href="https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Setup-x64.exe"><img src="pictures/download.png" width="320" alt="Download StashBox for Windows"></a>
+<a href="https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Setup-x64.exe"><img src="pictures/download.png" width="320" alt="Download StashBox for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Mac.dmg"><img src="pictures/download-mac.png" width="320" alt="Download StashBox for Mac (Early Testing)"></a>
 
-22 MB, for Windows 11 (64-bit). No email, no subscription and no administrator rights needed.
-
-**On a Mac?** [Download the test version](https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Mac.dmg) (25 MB, for macOS 13 or newer), and read [how to open it](#the-mac-version) first.
+**Windows:** 22 MB, for Windows 11 (64-bit). **Mac (Early Testing):** 25 MB, for macOS 13 or newer, [how to open it](#the-mac-version).<br>
+No email, no subscription and no administrator rights needed.
 
 [What’s new](https://github.com/cozyxo/stashbox/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Everything it can do](#everything-it-can-do) &nbsp;&nbsp;|&nbsp;&nbsp; [Questions](#questions) &nbsp;&nbsp;|&nbsp;&nbsp; [Discord](https://discord.gg/bxJgnPsDAr) &nbsp;&nbsp;|&nbsp;&nbsp; [Windows shows a warning?](#windows-shows-a-warning)
 
@@ -16,7 +15,7 @@
 
 ## Send your friends the whole beat, not a link
 
-StashBox is a free app for music producers. **Send drum kits, melodies and whole FL Studio projects to your friends, straight from the app into theirs.** Up to 1 GB at once, with no upload site and no links to pass around.
+StashBox is a free app for music producers, on Windows and Mac. **Send drum kits, melodies and whole FL Studio projects to your friends, straight from the app into theirs.** Up to 1 GB at once, with no upload site and no links to pass around.
 
 It also keeps everything you own in one place: every sound, kit, melody, vocal preset and FLP, ready to search, play and use.
 
@@ -142,11 +141,11 @@ It’s tested most with projects from FL Studio 21 up to FL Studio 2026. Most ol
 Only send what you’re allowed to share. Many sample packs don’t allow passing their sounds on.
 
 **Is there a Mac version?**<br>
-Yes, as a first test version, for macOS 13 or newer. [What to know about it](#the-mac-version).
+Yes, it’s in early testing. It runs on macOS 13 or newer. [What to know about it](#the-mac-version).
 
 ## The Mac version
 
-It's new and still a test version. It has the same features as on Windows, and runs on Macs with Apple chips and with Intel chips.
+StashBox works on the Mac too. It's in early testing: it has nearly everything from Windows, and is made for Macs with Apple chips and with Intel chips.
 
 **To open it the first time:**
 
