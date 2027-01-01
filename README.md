@@ -8,6 +8,8 @@
 
 22 MB, for Windows 11 (64-bit). No email, no subscription and no administrator rights needed.
 
+**On a Mac?** [Download the test version](https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Mac.dmg) (25 MB, for macOS 13 or newer), and read [how to open it](#the-mac-version) first.
+
 [What’s new](https://github.com/cozyxo/stashbox/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Everything it can do](#everything-it-can-do) &nbsp;&nbsp;|&nbsp;&nbsp; [Questions](#questions) &nbsp;&nbsp;|&nbsp;&nbsp; [Discord](https://discord.gg/bxJgnPsDAr) &nbsp;&nbsp;|&nbsp;&nbsp; [Windows shows a warning?](#windows-shows-a-warning)
 
 </div>
@@ -140,7 +142,26 @@ It’s tested most with projects from FL Studio 21 up to FL Studio 2026. Most ol
 Only send what you’re allowed to share. Many sample packs don’t allow passing their sounds on.
 
 **Is there a Mac version?**<br>
-Not yet. StashBox is for Windows 11.
+Yes, as a first test version, for macOS 13 or newer. [What to know about it](#the-mac-version).
+
+## The Mac version
+
+It's new and still a test version. It has the same features as on Windows, and runs on Macs with Apple chips and with Intel chips.
+
+**To open it the first time:**
+
+1. Open `StashBox-Mac.dmg` and drag StashBox into your Applications folder.
+2. Open StashBox. macOS says it can't check the app, because StashBox isn't registered with Apple. Close that message.
+3. Open *System Settings*, choose *Privacy & Security*, scroll down and press *Open Anyway*. Only do this if you downloaded it from this page.
+
+**We haven't tried these on a Mac yet:** dragging sounds into FL Studio, projects that were saved on a Mac, USB drives, and running it on an Intel Mac. If you do, press *Report a bug* in the app and tell us how it went.
+
+**What is different from Windows:**
+
+- The mini player can't see which song FL Studio has open. You choose it from the ones you saved last.
+- If you moved FL Studio's data folder, StashBox doesn't find it there.
+- After an update, macOS may ask again whether StashBox may open your folders.
+- A backup of your library only works on the system it was made on.
 
 ## Windows shows a warning
 
@@ -148,7 +169,7 @@ StashBox isn't signed with a paid certificate, so Windows may say that it "prote
 
 ## Private
 
-**Your sounds and projects stay on your PC unless you send them to a friend.** No ads, and no account needed.
+**Your sounds and projects stay on your computer unless you send them to a friend.** No ads, and no account needed.
 
 <details>
 <summary><b>Everything StashBox sends or keeps</b></summary>
@@ -160,7 +181,7 @@ What you send waits there until your friend has it, 7 days at most.
 
 While it is open, StashBox tells our counter so with a random number, its version and a few totals, like how many kits you made and how many sounds you have. So we know how many people use it, and for what. It never sends names or anything about you, and you can switch it off under Settings.
 
-If you press *Report a bug*, your text goes to us, with the pictures and technical details you see next to it: the versions of StashBox and Windows, the page you were on and the last errors, without your Windows name and file paths. You can leave all of them out. We read it on a private page and in a private Discord channel. Pictures are deleted from our server after 90 days, reports after a year.
+If you press *Report a bug*, your text goes to us, with the pictures and technical details you see next to it: the versions of StashBox and of Windows or macOS, the page you were on and the last errors, without your user name and file paths. You can leave all of them out. We read it on a private page and in a private Discord channel. Pictures are deleted from our server after 90 days, reports after a year.
 
 Apart from that it goes online only to ask this page for a new version, which you can switch off, to download it when you say so, and for the follower count on the welcome page, which comes from here too. Instagram, Discord and GitHub open in your browser only when you click them. If your PC lacks Microsoft's WebView2, the setup offers to get it from Microsoft.
 
@@ -169,7 +190,7 @@ Apart from that it goes online only to ask this page for a new version, which yo
 ## Good to know
 
 - This is an early version. Keep a backup of sounds and projects that matter to you.
-- To remove it, use *Installed apps* in Windows' settings. Your library stays unless you choose to delete it. Your sounds always stay.
+- To remove it, use *Installed apps* in Windows' settings. On a Mac, move StashBox from Applications to the Trash. Your library stays unless you choose to delete it. Your sounds always stay.
 - Found a problem? Press *Report a bug* in the app, or [tell us here](https://github.com/cozyxo/stashbox/issues). Anyone can read what you write, so leave out anything private.
 - StashBox is free to use and to share, but its code isn't public.
 
