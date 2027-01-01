@@ -6,7 +6,7 @@
 
 <a href="https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Setup-x64.exe"><img src="pictures/download.png" width="320" alt="Download StashBox for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/cozyxo/stashbox/releases/latest/download/StashBox-Mac.dmg"><img src="pictures/download-mac.png" width="320" alt="Download StashBox for Mac (Early Testing)"></a>
 
-**Windows:** 22 MB, for Windows 11 (64-bit). **Mac (Early Testing):** 25 MB, for macOS 13 or newer, [how to open it](#the-mac-version).<br>
+**Windows:** 23 MB, for Windows 11 (64-bit). **Mac (Early Testing):** 28 MB, for macOS 13 or newer, [how to open it](#the-mac-version).<br>
 No email, no subscription and no administrator rights needed.
 
 [What’s new](https://github.com/cozyxo/stashbox/releases/latest) &nbsp;&nbsp;|&nbsp;&nbsp; [Everything it can do](#everything-it-can-do) &nbsp;&nbsp;|&nbsp;&nbsp; [Questions](#questions) &nbsp;&nbsp;|&nbsp;&nbsp; [Discord](https://discord.gg/bxJgnPsDAr) &nbsp;&nbsp;|&nbsp;&nbsp; [Windows shows a warning?](#windows-shows-a-warning)
@@ -90,6 +90,16 @@ Every pattern from your songs and every MIDI file, sorted into melodies, chords,
 
 <img src="pictures/midi.png" width="100%" alt="All MIDI: chords, melodies and basslines with a small picture of their notes, key, tempo and the song they are from.">
 
+## Write your own in the piano roll
+
+Right-click any MIDI to open it in the piano roll, or start with an empty one. Draw notes, stamp whole chords, stay in key and hear it with your own sounds. Save it as a new MIDI and drag it into FL Studio. The one you started from stays as it was.
+
+<img src="pictures/roll.png" width="100%" alt="The piano roll: four chords and a melody in C minor while they play, with a keyboard on the left and the strength of each note below.">
+
+## Kits for everyone
+
+*Community Kits* is a page of free kits we put out, right inside the app. Search them, pick tags, and hear every sound before you download. Then the kit is in your library, ready to use.
+
 ## Keep it next to FL Studio
 
 The mini player stays in front of FL Studio. It finds the song you have open and shows its sounds and MIDI. Press + to save one to a kit while you work.
@@ -112,11 +122,12 @@ Which drums, 808s, kits and plugins show up most in your songs? StashBox counts 
 
 <table>
 <tr><td width="24%" valign="top"><b>Friends</b></td><td>Profiles with a picture, a banner, Instagram and Discord. Send kits, sounds, melodies, MIDI, folders, ZIP files, vocal presets and FL Studio projects, up to 1 GB at once. See who is online, what is on its way and what has arrived.</td></tr>
+<tr><td valign="top"><b>Community Kits</b></td><td>Free kits for everyone, right inside the app. Search them, pick tags, hear every sound before you decide, and download them straight into your kits.</td></tr>
 <tr><td valign="top"><b>Sounds</b></td><td>WAV, MP3, FLAC, OGG, AIFF, M4A and AAC. Search, favorites, tags, collections, and sounds like this one. Drag them into FL Studio.</td></tr>
 <tr><td valign="top"><b>Duplicates</b></td><td>Finds copies, even under other names, and sounds that are nearly the same. It warns you if a song uses one. Copies go to a quarantine first, so you can bring them back.</td></tr>
 <tr><td valign="top"><b>Kits</b></td><td>Build your own, fill them automatically, merge them, or bring in kits you already have. Covers, a 16-step beat to hear them, shuffle with locks, and export as a folder or ZIP.</td></tr>
-<tr><td valign="top"><b>MIDI</b></td><td>Piano roll, playback, transposing and export. Finds the same melody in different keys.</td></tr>
-<tr><td valign="top"><b>FL Studio projects</b></td><td>Tempo, plugins, samples, patterns and working time. Take out sounds and MIDI, and find samples that went missing.</td></tr>
+<tr><td valign="top"><b>MIDI</b></td><td>A piano roll to write and change melodies, chords and drums. Play them with your own sounds, change the key, and export. Finds the same melody in different keys.</td></tr>
+<tr><td valign="top"><b>FL Studio projects</b></td><td>Tempo, plugins, samples, patterns and working time. Take out sounds and MIDI. If a song misses a plugin or a sample, swap it for one you have. That makes a copy, and your project stays as it is.</td></tr>
 <tr><td valign="top"><b>Vocal presets</b></td><td>Packs, notes, favorites and the plugins each preset needs. Copy them to FL Studio or drag them in.</td></tr>
 <tr><td valign="top"><b>Mini player</b></td><td>Stays in front of FL Studio, knows the song you have open, and opens with Ctrl+Alt+K.</td></tr>
 <tr><td valign="top"><b>Report a bug</b></td><td>Tell us what went wrong right from the app. You see everything before it is sent.</td></tr>
@@ -177,6 +188,8 @@ StashBox isn't signed with a paid certificate, so Windows may say that it "prote
 If you make a profile, our server keeps its name, pictures, text, friends, the Instagram and Discord names you add, and when you last had StashBox open, until you delete it. Only your friends see those names and when you are online.
 
 What you send waits there until your friend has it, 7 days at most.
+
+When you download from Community Kits, our server counts it once. It is told a number that is different for every kit, so it can’t tell which kits are yours.
 
 While it is open, StashBox tells our counter so with a random number, its version and a few totals, like how many kits you made and how many sounds you have. So we know how many people use it, and for what. It never sends names or anything about you, and you can switch it off under Settings.
 
